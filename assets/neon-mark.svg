@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="neon" x1="7" y1="8" x2="41" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5278"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="14" fill="#17141f" stroke="#ffffff" stroke-opacity=".16"/>
+  <path d="M14 34V14l20 20V14" stroke="url(#neon)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
